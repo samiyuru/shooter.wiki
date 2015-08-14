@@ -37,7 +37,7 @@
 
 ![High level Design](http://imageshack.com/a/img661/4808/Owxwh9.png)
 
-When JQuery Game clients are connected through websockets, each of them are given a GUID for identification. Under that GUID each players details are stored in the server in an in-memory data store.
+When JQuery Game clients are connected through websockets, each of them are given a GUID by the server for identification. Under that GUID each players details are stored in the server in an in-memory data store.
 
 While the clients are playing the game they send messages to the server. Those messages are routed by the server to the relevant clients through websockets in order to maintain the synchronization.
 
