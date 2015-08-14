@@ -1,4 +1,4 @@
-# Multi Player Flight Game with WSO2 Application Server using Jaggery
+# Simple Multi Player Flight Game with WSO2 Application Server using Jaggery
 
 ## This game has been developed mainly based on the following technologies
 
