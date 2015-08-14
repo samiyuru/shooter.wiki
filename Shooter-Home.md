@@ -1,1 +1,10 @@
-# Multi player Game with WSO2 Application Server using  Jaggery
+# Multi player flight Game with WSO2 Application Server using Jaggery
+
+## This game has been developed mainly based on the following technologies
+
+* [JavaScript JQuery](https://jquery.com/) for client side
+
+* [WSO2 application server](http://wso2.com/products/application-server/) and [Jaggery Framework](http://jaggeryjs.org/) in server side.
+
+> Jaggery is a framework to write webapps and HTTP-focused web services for all aspects of the application: front-end, communication, Server-side logic and persistence in pure Javascript. One of the intents of this framework is to reduce the gap between writing web apps and web services. Importantly, Jaggery is open-source and released under Apache 2.0 - [http://jaggeryjs.org/](http://jaggeryjs.org/)
+
