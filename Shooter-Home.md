@@ -43,7 +43,7 @@ While the clients are playing the game they send messages to the server. Those m
 
 ***
 
-Source code can be found [here](https://github.com/samiyuru/shooter)
+Complete source code can be found [here](https://github.com/samiyuru/shooter)
 
 
 
