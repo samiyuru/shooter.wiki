@@ -1,4 +1,4 @@
-# Multi player flight Game with WSO2 Application Server using Jaggery
+# Multi Player Flight Game with WSO2 Application Server using Jaggery
 
 ## This game has been developed mainly based on the following technologies
 
@@ -37,6 +37,9 @@
 
 ![High level Design](http://imageshack.com/a/img661/4808/Owxwh9.png)
 
+When JQuery Game clients are connected through websockets, each of them are given a GUID for identification. Under that GUID each players details are stored in the server in an in-memory data store.
+
+While the clients are playing the game they send messages to the server. Those messages are routed by the server to the relevant clients through websockets in order to maintain the synchronization.
 
 ***
 
